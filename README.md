@@ -1,1 +1,1 @@
-MAGHIZHINI TRAVELS custom domain package
+MAGHIZHINITRAVELSmadurai custom domain package
