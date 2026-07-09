@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://spkgroupsmadurai-coder.github.io/MAGHIZHINI-TRAVELS/sitemap.xml
+Sitemap: https://www.maghizhinitravelsmadurai.com/sitemap.xml

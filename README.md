@@ -1,1 +1,1 @@
-MAGHIZHINI TRAVELS corrected PRO GitHub package for MAGHIZHINI-TRAVELS repository.
+MAGHIZHINI TRAVELS custom domain package
